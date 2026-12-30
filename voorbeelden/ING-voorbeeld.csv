@@ -1,0 +1,6 @@
+﻿Datum;Naam / Omschrijving;Rekening;Tegenrekening;Code;Af Bij;Bedrag (EUR);Mutatiesoort;Mededelingen;Saldo na mutatie;Tag
+20231230;Oranje Spaarrekening;NL00INGB0000000000;;GT;Af;2500;Online bankieren;Naar Oranje spaarrekening (voorbeeld);797,60;
+20231227;Voorbeeld Studio;NL00INGB0000000000;NL00KNAB0000000000;OV;Bij;1500;Overschrijving;Salaris december;3297,60;
+20231227;BELASTINGDIENST;NL00INGB0000000000;NL00INGB1111111111;IC;Af;73;Incasso;Voorbeeld belastingbetaling;1797,60;
+20231225;Alipay EUROPE LTD S.A;NL00INGB0000000000;DE00000000000000000000;ID;Af;10,44;iDEAL;Alipay www.aliexpress.com;1870,60;
+20231222;Voorbeeld ontvanger;NL00INGB0000000000;NL00RABO0000000000;GT;Af;43;Online bankieren;Voorbeeld betaling;1881,04;

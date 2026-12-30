@@ -1,0 +1,48 @@
+{
+  "Groepen": [
+    "Nog indelen",
+    "Sparen",
+    "Salaris",
+    "Belastingen",
+    "Webwinkels",
+    "Boodschappen",
+    "Brandstof"
+  ],
+  "Regels": [
+    {
+      "Prioriteit": 10,
+      "Groep": "Sparen",
+      "Veld": "Naam",
+      "Zoektekst": "Oranje Spaarrekening",
+      "Richting": "Alle"
+    },
+    {
+      "Prioriteit": 20,
+      "Groep": "Salaris",
+      "Veld": "Mededelingen",
+      "Zoektekst": "Salaris",
+      "Richting": "Bij"
+    },
+    {
+      "Prioriteit": 30,
+      "Groep": "Belastingen",
+      "Veld": "Naam",
+      "Zoektekst": "BELASTINGDIENST",
+      "Richting": "Alle"
+    },
+    {
+      "Prioriteit": 40,
+      "Groep": "Webwinkels",
+      "Veld": "Mededelingen",
+      "Zoektekst": "aliexpress.com",
+      "Richting": "Alle"
+    },
+    {
+      "Prioriteit": 50,
+      "Groep": "Boodschappen",
+      "Veld": "Naam",
+      "Zoektekst": "ALBERT HEIJN",
+      "Richting": "Alle"
+    }
+  ]
+}
